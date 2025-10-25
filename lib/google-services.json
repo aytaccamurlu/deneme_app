@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "162937240429",
+    "project_id": "otel-app-23518",
+    "storage_bucket": "otel-app-23518.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162937240429:android:d101b3e9700114aa5df864",
+        "android_client_info": {
+          "package_name": "com.aytac.otelapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8rRLFQr1onzRELWhCkOmL1WytN4_Vj68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162937240429:android:723639e7905f96f35df864",
+        "android_client_info": {
+          "package_name": "com.company.ecommerce"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8rRLFQr1onzRELWhCkOmL1WytN4_Vj68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162937240429:android:68e9f9ac4aee2eac5df864",
+        "android_client_info": {
+          "package_name": "com.example.deneme_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8rRLFQr1onzRELWhCkOmL1WytN4_Vj68"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
